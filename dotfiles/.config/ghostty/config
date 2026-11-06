@@ -6,6 +6,8 @@ background = #000000
 background-opacity = 0.85
 # Bell configuration
 bell-features=audio,system
+# Cursor controls
+cursor-click-to-move = false
 # Ghostty sudo fix
 shell-integration-features = sudo
 # Theme

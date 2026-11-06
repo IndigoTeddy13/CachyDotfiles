@@ -47,7 +47,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("xrdb -merge ~/.Xresources")
     hl.exec_cmd("xsettingsd")
     -- Systray applets:
-    hl.exec_cmd("arch-update --tray")
+    hl.exec_cmd("sleep 3 && cachy-update --tray")
     hl.exec_cmd("fcitx5 -d")
     hl.exec_cmd("copyq --start-server")
     hl.exec_cmd("noctalia")
@@ -97,11 +97,11 @@ hl.config({
         gaps_in  = 5,
         gaps_out = 10,
 
-        border_size = 2,
+        border_size = 4,
 
         col = {
             active_border   = { colors = {colors.on_primary_fixed_variant, colors.tertiary_fixed_dim}, angle = 45 },
-            inactive_border = "rgba(" .. colors.surface_variant.dark.hex_stripped .. "aa)",
+            inactive_border = tonumber(colors.surface_variant:sub(1, 6) .. "aa", 16),
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
