@@ -67,6 +67,7 @@ update() {
     # cargo install-update --all
     # pipx upgrade-all
     update_flatpak_list
+    flatpak run it.mijorus.gearlever --fetch-updates
 }
 
 # SSH wrapper function
@@ -87,3 +88,4 @@ alias deacticonda="conda deactivate"
 alias pip="pip3"
 alias neofetch="fastfetch -c neofetch"
 alias icat="kitty +kitten icat"
+alias gearlever="flatpak run it.mijorus.gearlever"
