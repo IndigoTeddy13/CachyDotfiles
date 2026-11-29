@@ -4,6 +4,8 @@ com.slack.Slack
 com.usebottles.bottles
 dev.vencord.Vesktop
 io.github.kolunmi.Bazaar
+io.mrarm.mcpelauncher
+it.mijorus.gearlever
 net.ankiweb.Anki
 net.pixieditor.PixiEditor
 org.audacityteam.Audacity

@@ -51,6 +51,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("fcitx5 -d")
     hl.exec_cmd("copyq --start-server")
     hl.exec_cmd("noctalia")
+    hl.exec_cmd("sleep 3 && flatpak run --command=gearlever it.mijorus.gearlever --fetch-updates")
     -- Other utilities
     -- hl.exec_cmd("ollama serve")
     -- Settings to prevent systemd from skipping the XF86PowerOff keybind:

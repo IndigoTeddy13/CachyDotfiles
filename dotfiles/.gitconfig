@@ -1,5 +1,7 @@
 [user]
-    name = IndigoTeddy13
-    email = 90729867+IndigoTeddy13@users.noreply.github.com
+	name = IndigoTeddy13
+	email = 90729867+IndigoTeddy13@users.noreply.github.com
+[init]
+	defaultBranch = main
 [url "git@github.com:"]
 	insteadOf = https://github.com/
