@@ -1,12 +1,7 @@
 [Desktop Entry]
+Type=Application
 Version=1.0
-Name=Helium Browser
-
-# For future reference, these translations are available in the Chromium
-# tree at chrome/installer/linux/common/desktop.template.
-#
-# Only KDE 4 seems to use GenericName, so we reuse the KDE strings.
-# From Ubuntu's language-pack-kde-XX-base packages, version 9.04-20090413.
+Name=Helium
 GenericName=Web Browser
 GenericName[ar]=متصفح الشبكة
 GenericName[bg]=Уеб браузър
@@ -48,7 +43,6 @@ GenericName[uk]=Веб-браузер
 GenericName[zh_CN]=网页浏览器
 GenericName[zh_HK]=網頁瀏覽器
 GenericName[zh_TW]=網頁瀏覽器
-# Not translated in KDE, from Epiphany 2.26.1-0ubuntu1.
 GenericName[bn]=ওয়েব ব্রাউজার
 GenericName[fil]=Web Browser
 GenericName[hr]=Web preglednik
@@ -58,8 +52,6 @@ GenericName[sk]=WWW prehliadač
 GenericName[sr]=Интернет прегледник
 GenericName[te]=వెబ్ బ్రౌజర్
 GenericName[vi]=Bộ duyệt Web
-
-# Gnome and KDE 3 uses Comment.
 Comment=Access the Internet
 Comment[ar]=الدخول إلى الإنترنت
 Comment[bg]=Достъп до интернет
@@ -110,16 +102,16 @@ Comment[vi]=Truy cập Internet
 Comment[zh_CN]=访问互联网
 Comment[zh_HK]=連線到網際網路
 Comment[zh_TW]=連線到網際網路
-
-Exec=helium-browser --profile-directory="Default" %U
-StartupNotify=true
-StartupWMClass=helium
+Icon=/home/indigo/AppImages/.icons/helium
+TryExec=/home/indigo/AppImages/helium.appimage --profile-directory="Default"
+Exec=/home/indigo/AppImages/helium.appimage --profile-directory="Default" %U
 Terminal=false
-Icon=helium-browser
-Type=Application
-Categories=Network;WebBrowser;
 MimeType=application/pdf;application/rdf+xml;application/rss+xml;application/xhtml+xml;application/xhtml_xml;application/xml;image/gif;image/jpeg;image/png;image/webp;text/html;text/xml;x-scheme-handler/http;x-scheme-handler/https;
+Categories=Network;WebBrowser;
+StartupNotify=true
 Actions=new-window;new-private-window;
+X-AppImage-Version=0.23.1.1
+X-AppImage-Name=Helium
 
 [Desktop Action new-window]
 Name=New Window
@@ -173,7 +165,8 @@ Name[uk]=Нове вікно
 Name[vi]=Cửa sổ Mới
 Name[zh_CN]=新建窗口
 Name[zh_TW]=開新視窗
-Exec=helium-browser --profile-directory="Default"
+Icon=/home/indigo/AppImages/.icons/helium
+Exec=/home/indigo/AppImages/helium.appimage --profile-directory="Default"
 
 [Desktop Action new-private-window]
 Name=New Incognito Window
@@ -225,4 +218,5 @@ Name[uk]=Нове вікно в режимі анонімного перегля
 Name[vi]=Cửa sổ ẩn danh mới
 Name[zh_CN]=新建隐身窗口
 Name[zh_TW]=新增無痕式視窗
-Exec=helium-browser --incognito --profile-directory="Default"
+Icon=/home/indigo/AppImages/.icons/helium
+Exec=/home/indigo/AppImages/helium.appimage --profile-directory="Default" --incognito

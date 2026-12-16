@@ -2,12 +2,13 @@ firefox.desktop
 org.gnome.Nautilus.desktop
 org.libreoffice.LibreOffice.writer.desktop
 dev.vencord.Vesktop.desktop
-chrome-cifhbcnohmdccbgoicgdjpfamggdegmo-Profile_1.desktop
+chrome-ompifgpmddkgmclendfeacglnodjjndh-Profile_1.desktop
 chrome-fdbibeljcgcjkpedilpdafnjdmbjjjep-Profile_3.desktop
 com.mitchellh.ghostty.desktop
 com.microsoft.VSCode.desktop
 com.obsproject.Studio.desktop
 LiveSplit.desktop
+losslesscut.desktop
 io.github.kolunmi.Bazaar.desktop
 com.slack.Slack.desktop
 chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Profile_2.desktop

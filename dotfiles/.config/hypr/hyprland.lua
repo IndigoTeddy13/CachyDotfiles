@@ -321,13 +321,17 @@ hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
--- Laptop multimedia keys for volume and LCD brightness
+-- Laptop multimedia keys for volume
 hl.bind("XF86AudioRaiseVolume",  hl.dsp.exec_cmd("noctalia msg volume-up"),     { locked = true, repeating = true }) -- wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+
 hl.bind("XF86AudioLowerVolume",  hl.dsp.exec_cmd("noctalia msg volume-down"),     { locked = true, repeating = true }) -- wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-
 hl.bind("XF86AudioMute",         hl.dsp.exec_cmd("noctalia msg volume-mute"),   { locked = true, repeating = true }) -- wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
 hl.bind("XF86AudioMicMute",      hl.dsp.exec_cmd("noctalia msg mic-mute"),    { locked = true, repeating = true }) -- wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle
+
+-- Laptop multimedia keys for brightness
 hl.bind("XF86MonBrightnessUp",   hl.dsp.exec_cmd("noctalia msg brightness-up"), { locked = true, repeating = true }) -- brightnessctl s 5%+
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("noctalia msg brightness-down"), { locked = true, repeating = true }) -- brightnessctl s 5%-
+hl.bind("XF86KbdBrightnessUp",   hl.dsp.exec_cmd("noctalia msg kbd-brightness-up"),   { locked = true, repeating = true }) -- brightnessctl -d '*kbd_backlight' s 1+
+hl.bind("XF86KbdBrightnessDown", hl.dsp.exec_cmd("noctalia msg kbd-brightness-down"), { locked = true, repeating = true }) -- brightnessctl -d '*kbd_backlight' s 1-
 
 -- Requires playerctl
 hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("noctalia msg media toggle"), { locked = true }) -- playerctl play-pause
