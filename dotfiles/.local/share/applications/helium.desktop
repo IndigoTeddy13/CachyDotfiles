@@ -103,8 +103,8 @@ Comment[zh_CN]=访问互联网
 Comment[zh_HK]=連線到網際網路
 Comment[zh_TW]=連線到網際網路
 Icon=/home/indigo/AppImages/.icons/helium
-TryExec=/home/indigo/AppImages/helium.appimage --profile-directory="Default"
-Exec=/home/indigo/AppImages/helium.appimage --profile-directory="Default" %U
+TryExec=/home/indigo/AppImages/helium.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/indigo/AppImages/helium.appimage --profile-directory="Default" %U
 Terminal=false
 MimeType=application/pdf;application/rdf+xml;application/rss+xml;application/xhtml+xml;application/xhtml_xml;application/xml;image/gif;image/jpeg;image/png;image/webp;text/html;text/xml;x-scheme-handler/http;x-scheme-handler/https;
 Categories=Network;WebBrowser;
@@ -166,7 +166,7 @@ Name[vi]=Cửa sổ Mới
 Name[zh_CN]=新建窗口
 Name[zh_TW]=開新視窗
 Icon=/home/indigo/AppImages/.icons/helium
-Exec=/home/indigo/AppImages/helium.appimage --profile-directory="Default"
+Exec=/home/indigo/AppImages/helium.appimage --profile-directory="Default" %U
 
 [Desktop Action new-private-window]
 Name=New Incognito Window
@@ -219,4 +219,4 @@ Name[vi]=Cửa sổ ẩn danh mới
 Name[zh_CN]=新建隐身窗口
 Name[zh_TW]=新增無痕式視窗
 Icon=/home/indigo/AppImages/.icons/helium
-Exec=/home/indigo/AppImages/helium.appimage --profile-directory="Default" --incognito
+Exec=/home/indigo/AppImages/helium.appimage  --profile-directory="Default" --incognito %U
